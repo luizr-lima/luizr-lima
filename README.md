@@ -2,7 +2,7 @@
 
 **``**
 
-Me chamo Luiz Ricardo Gabriel dos Santos Lima, tenho 17 anos e sou natural do Paraná. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na UTFPR-CP. Amo conteúdos e projetos ligados a tecnologia e jogos.
+Me chamo Luiz Ricardo Gabriel dos Santos Lima, tenho 18 anos e sou natural do Paraná. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na UTFPR-CP. Amo conteúdos e projetos ligados a tecnologia e jogos.
 
 <p align= "left">
   <a href="https://github.com/luizr-lima?tab=followers">
